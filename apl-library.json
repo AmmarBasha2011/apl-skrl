@@ -1,0 +1,20 @@
+{
+  "name": "skrl",
+  "package": "skrl",
+  "version": "1.0.0",
+  "title": "مكتبة skrl — مكتبة skrl للغة APL للغة APL",
+  "description": "مكتبة skrl للغة APL. كلمات عربية للغة APL تلف حزمة skrl.",
+  "entry": "skrl_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "skrl"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "skrl"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-skrl"
+}
