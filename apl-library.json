@@ -3,7 +3,7 @@
  "package": "skrl",
  "version": "1.0.0",
  "title": "مكتبة skrl للغة APL",
- "description": "مكتبة skrl للغة APL. كلمات عربية للغة APL تلف حزمة skrl.",
+ "description": "تعلّم معزّز بوحدات مرنة بأسماء عربية: الوكلاء والبيئات.",
  "entry": "skrl_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
