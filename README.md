@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة skrl للغة APL
 
 مكتبة skrl للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `skrl`.
